@@ -158,6 +158,12 @@ section[id] { scroll-margin-top: 110px; }
 .hero__siatka { display: grid; grid-template-columns: 1.08fr .92fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
 .hero__lead { font-size: 1.15rem; color: var(--szary); max-width: 560px; }
 .hero__przyciski { display: flex; flex-wrap: wrap; gap: 14px; margin: 30px 0 34px; }
+.skrot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(24px, 4vw, 56px); margin: 0; }
+.skrot > div { padding: 12px 0; border-bottom: 1px dashed var(--linia); }
+.skrot dt { font-weight: 700; color: var(--fiolet-ciemny); font-size: .86rem; text-transform: uppercase; letter-spacing: .04em; }
+.skrot dd { margin: 2px 0 0; font-size: 1rem; }
+.skrot a { color: var(--fiolet); font-weight: 600; }
+@media (max-width: 820px) { .skrot { grid-template-columns: 1fr; } }
 .atuty { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; max-width: 540px; }
 .atuty li { display: flex; gap: 10px; align-items: flex-start; font-weight: 600; font-size: .96rem; }
 .atuty svg { width: 22px; height: 22px; flex: none; color: var(--fiolet); margin-top: 2px; }
